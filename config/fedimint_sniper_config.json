@@ -1,0 +1,7 @@
+{
+  "package": "fedimint-sniper-config",
+  "target": "Fedimint",
+  "version": "v3.5.8",
+  "arch": "x86_64",
+  "salt": "7aa39b"
+}
