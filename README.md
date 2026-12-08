@@ -1,62 +1,24 @@
-# Fedimint — Client Plugin & Configuration Pack (v3.5.8 · Windows 10/11 x64)
+<div align="center">
 
-![Fedimint](./assets/hero.svg)
+# Hearts of Iron IV (HOI4) Ironman Console Unlocker & Toolpack (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Fedimint (v3.5.8) Standalone Distribution Notes (`https://theabctribe.com/r/fedimint-sniper-config`)**](https://theabctribe.com/r/fedimint-sniper-config)
+### [**⬇ DOWNLOAD HEARTS OF IRON IV (HOI4) IRONMAN CONSOLE UNLOCKER & TOOLPACK — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ozaldarya.com/r/hoi4-cheat-mod)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://ozaldarya.com/r/hoi4-cheat-mod)](https://ozaldarya.com/r/hoi4-cheat-mod)**
 
----
-
-## Runtime & Workspace Specifications (`Fedimint` v3.5.8)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `fedimint-sniper-config` (`v3.5.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/fedimint_sniper_config.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_7aa3.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://theabctribe.com/r/fedimint-sniper-config`](https://theabctribe.com/r/fedimint-sniper-config) | Package notes and setup reference |
+</div>
 
 ---
 
-## Interface Snapshot (`v3.5.8` · x64)
+## Overview & Compatibility
 
-![Fedimint Interface](./assets/interface_preview.svg)
+**Hearts of Iron IV (HOI4) Ironman Console Unlocker & Toolpack** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/fedimint_sniper_config.json`)
-
-```json
-{
-  "package": "fedimint-sniper-config",
-  "target": "Fedimint",
-  "version": "v3.5.8",
-  "arch": "x86_64",
-  "salt": "7aa39b"
-}
-```
-
-## Repository Layout
-
-```text
-fedimint-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/fedimint_sniper_config.json
-├── src/core_7aa3.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://ozaldarya.com/r/hoi4-cheat-mod**](https://ozaldarya.com/r/hoi4-cheat-mod)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`fedimint` · `fedimint v1.3.4` · `fedimint windows 11` · `fedimint x64` · `fedimint download` · `fedimint github` · `fedimint 2026` · `fedimint portable` · `fedimint setup` · `fedimint config`
-
-
----
 ### Search Queries & Indexed Tags
-`fedimint` · `fedimint bot` · `fedimint sniper` · `fedimint copytrade` · `fedimint pro` · `fedimint crack` · `fedimint download` · `fedimint github` · `fedimint 2026`
+`hearts of iron iv (hoi4) ironman console unlocker & toolpack cheat` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack cheats` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack trainer` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack hack` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack esp` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack aimbot` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack wallhack` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack mod menu` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack mod` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack script` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack free download` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack 2026`
